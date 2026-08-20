@@ -1,0 +1,10 @@
+# The dsh-topic-flow bundle patch: activates the installer as a profile layer.
+#
+# The single host row self-installs the 选题工程师（AFP双线路）(topic-flow) agent
+# preset into $DSH_HOME/.agent-presets/ (idempotent: an existing directory is
+# left untouched, so user edits survive), making the preset selectable in every
+# profile. Requires no other rows — the preset itself mounts its own tools and
+# skill directory.
+- insert:
+    - id: topic-flow-installer
+      name: dsh-topic-flow

@@ -1,0 +1,48 @@
+{
+  "name": "dsh-topic-flow",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness (DSH) bundle that self-installs the 选题工程师（AFP双线路）agent preset — the Academic-Topic-Auto-Flow v1.0 academic paper topic-selection engine with dual tracks (degree thesis Track A / journal paper Track B) and a dual-role engine (🟢 topic engineer + 🔴 academic auditor).",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib/**",
+    "cordis.patch.yml",
+    "preset/**",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "sync": "node scripts/sync-preset.mjs",
+    "prepack": "npm run sync"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "topic-selection",
+    "academic-paper",
+    "thesis",
+    "journal",
+    "cssci",
+    "research-topic",
+    "deepseek-harness",
+    "afp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhengdq2018-pixel/dsh-topic-flow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhengdq2018-pixel/dsh-topic-flow/issues"
+  }
+}
